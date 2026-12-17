@@ -6,10 +6,7 @@ namespace TwelveDaysTask
     {
         static void Main(string[] args)
         {
-            string[] gifts = { "partridge in a pear tree", "turtle doves", "French hens", "calling birds", "gold rings", "geese a-laying", "swans a-swimming", "maids a-milking", "ladies dancing", "lords a-leaping", "pipers piping", "drummers drumming" };
-            int day = 3;
-            Console.WriteLine($"On the {day}rd day of Christmas my true love sent to me {day} {gifts[day - 1]}");
-
+            
             //For a given input n, output the gift given on that day
             //For a given input n, output all the gifts for a given day
             //E.g.
@@ -18,6 +15,16 @@ namespace TwelveDaysTask
             //2 Turtle Doves
             //And a partridge in a pear tree
             //Create the full lyrics from the 1st day to the 12th and output them on screen
+
+            string[] gifts = { "partridge in a pear tree", "turtle doves", "French hens", "calling birds", "gold rings", "geese a-laying", "swans a-swimming", "maids a-milking", "ladies dancing", "lords a-leaping", "pipers piping", "drummers drumming" };
+            Console.WriteLine("Give a day");
+            int day = Convert.ToInt32(Console.ReadLine());
+            Console.WriteLine($"On the {day}rd day of Christmas my true love sent to me {day} {gifts[day - 1]}");
+            for(int i=0; i < day; i--)
+            {
+               
+                Console.WriteLine("On the
+            }
 
 
             // Extension
