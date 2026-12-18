@@ -1,12 +1,15 @@
 ﻿
 
+using System.ComponentModel;
+using System.Runtime.InteropServices.JavaScript;
+
 namespace TwelveDaysTask
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            
+
             //For a given input n, output the gift given on that day
             //For a given input n, output all the gifts for a given day
             //E.g.
@@ -16,21 +19,174 @@ namespace TwelveDaysTask
             //And a partridge in a pear tree
             //Create the full lyrics from the 1st day to the 12th and output them on screen
 
-            string[] gifts = { "partridge in a pear tree", "turtle doves", "French hens", "calling birds", "gold rings", "geese a-laying", "swans a-swimming", "maids a-milking", "ladies dancing", "lords a-leaping", "pipers piping", "drummers drumming" };
-            Console.WriteLine("Give a day");
-            int day = Convert.ToInt32(Console.ReadLine());
-            Console.WriteLine($"On the {day}rd day of Christmas my true love sent to me {day} {gifts[day - 1]}");
-            for(int i=0; i < day; i--)
-            {
-               
-                Console.WriteLine("On the
-            }
-
+            //string[] gifts = { "partridge in a pear tree", "turtle doves", "French hens", "calling birds", "gold rings", "geese a-laying", "swans a-swimming", "maids a-milking", "ladies dancing", "lords a-leaping", "pipers piping", "drummers drumming" };
+            //Console.WriteLine("Give a day");
+            //int day = Convert.ToInt32(Console.ReadLine());
+            //Console.WriteLine($"On the {day}rd day of Christmas my true love sent to me {day} {gifts[day - 1]}");
+            //for (int i = day; i > 0; i--)
+            //{
+            //    Console.WriteLine($"{i} {gifts[i - 1]}");
+            //}
+            //Console.WriteLine();
+            //int ChristmasDay = Convert.ToInt32(1);
+            //Console.WriteLine("Now for the full song!!");
+            //Console.WriteLine();
+            //for (int i = 12; i > 0; i--)
+            //{
+            //    Console.WriteLine("On the, " + ChristmasDay + " day of christmas my true love sent to me:");
+            //    for (int j = ChristmasDay; j > 0; j--)
+            //    {
+            //        Console.WriteLine($"{j} {gifts[j - 1]}");
+            //    }
+            //    Console.WriteLine();
+            //    ChristmasDay = ChristmasDay + 1;
+            //}
 
             // Extension
             //Create a game so that the program asks the user which day a given gift is from and keep going until all the correct presents have been guessed
             //Create a scoring system so that if the person guesses all right first time, they get a perfect score, but it penalises them each time they get a guess wrong
             //Adapt your program so that the user has a choice at the start of which task they would like to do
+
+
+            Console.WriteLine("What do you want to do? Guess all the gifts or hear the song?");
+            string option = Console.ReadLine();
+            if (option == "hear the song")
+            {
+                string[] gifts = { "partridge in a pear tree", "turtle doves", "French hens", "calling birds", "gold rings", "geese a-laying", "swans a-swimming", "maids a-milking", "ladies dancing", "lords a-leaping", "pipers piping", "drummers drumming" };
+                Console.WriteLine("Give a day");
+                int day = Convert.ToInt32(Console.ReadLine());
+                Console.WriteLine($"On the {day}rd day of Christmas my true love sent to me {day} {gifts[day - 1]}");
+                for (int i = day; i > 0; i--)
+                {
+                    Console.WriteLine($"{i} {gifts[i - 1]}");
+                }
+                Console.WriteLine();
+                int ChristmasDay = Convert.ToInt32(1);
+                Console.WriteLine("Now for the full song!!");
+                Console.WriteLine();
+                for (int i = 12; i > 0; i--)
+                {
+                    Console.WriteLine("On the, " + ChristmasDay + " day of christmas my true love sent to me:");
+                    for (int j = ChristmasDay; j > 0; j--)
+                    {
+                        Console.WriteLine($"{j} {gifts[j - 1]}");
+                    }
+                    Console.WriteLine();
+                    ChristmasDay = ChristmasDay + 1;
+                }
+            }
+            if (option == "guess the presents");
+            {
+                Console.WriteLine("lets start!");
+                int score = 0;
+                Console.WriteLine("How many partridge in a pear tree");
+                int answer1 = Convert.ToInt32(Console.ReadLine());
+                if (answer1==1)
+                {
+                    Console.WriteLine("CORRECT!");
+                    score = score + 1;
+                }
+                else
+                {
+                    Console.WriteLine("INCORRECT");
+                    score = score - 1;
+                }
+
+                Console.WriteLine("How many turtle doves");
+                int answer2 = Convert.ToInt32(Console.ReadLine());
+                if (answer2 == 2)
+                {
+                    Console.WriteLine("CORRECT!");
+                    score = score + 1;
+                }
+                else
+                {
+                    Console.WriteLine("INCORRECT");
+                    score = score - 1;
+                }
+
+                Console.WriteLine("How many french hens");
+                int answer3 = Convert.ToInt32(Console.ReadLine());
+                if (answer3 == 3)
+                {
+                    Console.WriteLine("CORRECT!");
+                    score = score + 1;
+                }
+                else
+                {
+                    Console.WriteLine("INCORRECT");
+                    score = score - 1;
+                }
+
+                Console.WriteLine("How many calling birds ");
+                int answer4 = Convert.ToInt32(Console.ReadLine());
+                if (answer4 == 4)
+                {
+                    Console.WriteLine("CORRECT!");
+                    score = score + 1;
+                }
+                else
+                {
+                    Console.WriteLine("INCORRECT");
+                    score = score - 1;
+                }
+
+
+                Console.WriteLine("How many gold rings");
+                int answer5 = Convert.ToInt32(Console.ReadLine());
+                if (answer5 == 5)
+                {
+                    Console.WriteLine("CORRECT!");
+                    score = score + 1;
+                }
+                else
+                {
+                    Console.WriteLine("INCORRECT");
+                    score = score - 1;
+                }
+
+
+                Console.WriteLine("How many geese-a-laying");
+                int answer6 = Convert.ToInt32(Console.ReadLine());
+                if (answer6 == 6)
+                {
+                    Console.WriteLine("CORRECT!");
+                    score = score + 1;
+                }
+                else
+                {
+                    Console.WriteLine("INCORRECT");
+                    score = score - 1;
+                }
+
+                Console.WriteLine("How many swan a swimming");
+                int answer7 = Convert.ToInt32(Console.ReadLine());
+                if (answer7 == 7)
+                {
+                    Console.WriteLine("CORRECT!");
+                    score = score + 1;
+                }
+                else
+                {
+                    Console.WriteLine("INCORRECT");
+                    score = score - 1;
+                }
+
+                Console.WriteLine("How many partridge in a pear tree");
+                int answer1 = Convert.ToInt32(Console.ReadLine());
+                if (answer1 == 1)
+                {
+                    Console.WriteLine("CORRECT!");
+                    score = score + 1;
+                }
+                else
+                {
+                    Console.WriteLine("INCORRECT");
+                    score = score - 1;
+                }
+
+            }
+
 
 
         }
